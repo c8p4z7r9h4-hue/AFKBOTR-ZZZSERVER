@@ -31,8 +31,8 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
+        "I'm an Admin!!!",
+        "Subscribe to Aviator1zz!",
         "I like to play Minecraft!"
       ]
     },
@@ -74,7 +74,7 @@
   },
   "discord": {
     "enabled": false,
-    "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+    "webhookUrl": "https://discord.com/api/webhooks/1534871547033026630/ISZ5rCr5sBCOMI4q1M3Z5QMY-WoF3ulhaz67adag9W7PUTPw31xXMDR3laAyP-DFz7IH",
     "events": {
       "connect": true,
       "disconnect": true,
